@@ -1,0 +1,9 @@
+k: 20
+alpha: 10.0
+min_neighbors: 5
+unit_family_filter: true
+fusion_weights:
+  text: 0.5
+  image: 0.3
+  numeric: 0.2
+

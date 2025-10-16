@@ -1,0 +1,6 @@
+data_root: /DATA1/ai23mtech12002/hackathon/DATA
+processed_dir: /DATA1/ai23mtech12002/hackathon/DATA/Processed_data
+train_csv: /DATA1/ai23mtech12002/hackathon/DATA/Processed_data/train_v2.csv
+test_csv: /DATA1/ai23mtech12002/hackathon/DATA/Processed_data/test_v2.csv
+image_root: /DATA1/ai23mtech12002/hackathon/DATA/Processed_data
+

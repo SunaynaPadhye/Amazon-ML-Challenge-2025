@@ -1,0 +1,28 @@
+# Smart Product Pricing - Dependencies
+
+# Core ML/DL
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers>=2.2.0
+sentencepiece>=0.2.0
+open_clip_torch>=2.20.0
+
+# Retrieval & Indexing
+faiss-cpu>=1.7.0  # Use faiss-gpu if CUDA available
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+pillow>=10.0.0
+pydantic>=2.0.0
+
+# Utilities
+tqdm>=4.65.0
+PyYAML>=6.0
+pyarrow>=12.0.0  # For parquet support
+
+# Optional (for visualization/analysis)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
